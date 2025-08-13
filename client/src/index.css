@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@tailwind utilities;
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('../public/fonts/Gilroy-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@theme {
+  --color-main-bg:#FAFAFA;
+  --color-primary : #CB561D;
+  --color-tag: #00423E;
+
+}
+
+*{
+  font-family: 'Gilroy', sans-serif;
+}
+
+a {
+  text-decoration: inherit;
+  font-family: 'Gilroy', sans-serif;
+  font-weight: 400;
+}
+
+a:hover {
+  color: #CB561D;
+}
+
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+h2{
+  font-size: 1.7em;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+
+button{
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+button:hover{
+  opacity: 0.55;
+
+}
+
+.fc-highlight{
+  background-color:inherit !important;
+}

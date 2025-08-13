@@ -1,0 +1,36 @@
+{
+  "courts": [
+    { "id": 1, "name": "Court 1" },
+    { "id": 2, "name": "Court 2" },
+    { "id": 3, "name": "Court 3" }
+  ],
+  "reservations": [
+    {
+      "id": "1",
+      "title": "John vs Mike - Court 1",
+      "start": "2025-01-28T10:00:00",
+      "end": "2025-01-28T11:00:00",
+      "courtId": 1,
+      "player": "John Smith",
+      "color": "#4CAF50"
+    },
+    {
+      "id": "2",
+      "title": "Tennis Lesson - Court 2",
+      "start": "2025-01-28T14:00:00",
+      "end": "2025-01-28T15:30:00",
+      "courtId": 2,
+      "player": "Sarah Johnson",
+      "color": "#2196F3"
+    },
+    {
+      "id": "3",
+      "title": "Tournament Match - Court 3",
+      "start": "2025-01-29T09:00:00",
+      "end": "2025-01-29T11:00:00",
+      "courtId": 3,
+      "player": "David Brown",
+      "color": "#FF9800"
+    }
+  ]
+}
